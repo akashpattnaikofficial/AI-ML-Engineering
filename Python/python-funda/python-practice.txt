@@ -1,0 +1,362 @@
+1.name = "akash"
+age = 25
+height = 5.7
+employeed = true
+
+print(name)
+print(age)
+print(height)
+print(employeed)
+
+print(type(name))
+print(type(age))
+print(type(height))
+print(type(employeed))
+
+2. 
+num1=int(input("Enter first number: "))
+num2=int(input("Enter Second number: "))
+
+print(num1 + num2)
+print(num1 - num2)
+print(num1 * num2)
+print(num1 / num2)
+print(num1 ** num2)
+print(num1 // num2)
+print(num1 % num2)
+
+3.
+var1 = 5
+var2 = 8
+
+var1 = var1 + var2
+var2 = var1 - var2
+var1 = var1 - var2
+
+print(var1)
+print(var2)
+
+
+4.
+a = int("100")
+b = float("25.75")
+c= str(50)
+d = bool(1)
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+
+5.
+l = 25
+w = 26
+A=l*w
+P=2*(l+w) 
+
+print(A)
+print(P)
+
+
+6. 
+num = int(input("Enter a number: "))
+
+    if num > 0:
+        print("Positive number")
+
+    elif num < 0:
+        print("Negative number")
+
+    else num == 0:
+        print("It's zero")
+
+
+
+7.
+num = int(input("Enter a number: "))
+
+if num > 0 and num % 2 == 0:
+     print("even number")
+
+elif num > 0 and num % 2 !=0 :
+        print("odd number")
+elif num < 0:
+    print("negative number")
+else:
+    print("Its zero")
+
+
+8.
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+num3 = int(input("Enter third number: "))
+
+if num1 > num2 and num1 > num3:
+   print("num1 is greater than both")
+elif num2 > num1 and num2 > num3:
+   print("num2 is greater than both")
+else:
+   print("num3 is greater than both")
+
+9.
+mark = float(input("Enter the number: "))
+if 90<mark<=100: 
+  print("Grade A")
+elif 80<mark<=89: 
+    print("Grade B")
+elif 70<mark<=79: 
+    print("Grade C")
+elif 60<mark<=69: 
+    print("Grade D")
+else: 
+    print("Fail")
+
+
+10.
+pre_username = "akash123"
+pre_password = "axash"
+
+username = input("Enter username: ")
+password = input("Enter password: ")
+
+if username == pre_username and password == pre_password:
+   print("Hey! You are logged in...😎")
+else:
+   print("Please re-enter details...😔")
+
+
+11.
+for num in range(1,101):
+    print(num)
+
+12.
+user_num = input("Enter number: ")
+
+for num in range(1,11):
+   print(num*int(user_num))
+
+13.
+total = 0
+for num in range(1,101):
+  if num % 2 == 0:
+     total +=num
+print(total)
+
+
+14. 
+number = 5
+sum = 1
+for num in range(1,number+1):
+  if num < number + 1:
+     sum *= num
+print(sum)
+
+
+15. 
+number = 1258
+number2 = 0
+
+while number > 0:
+    digit = number % 10
+    number2 = number2 * 10 + digit
+    number //= 10
+
+print("Reversed number:", number2)
+
+
+16.
+name = input("enter name: ")
+print(len(name))
+
+17.
+word = input("enter word: ")
+vowels = 0
+consonants = 0
+
+for w in word:
+    if w == "a" or w == "e" or w == "i" or w == "o" or w == "u":
+        vowels += 1
+    
+print(f"number of vowels : {vowels}")
+print(f"number of consonants : {len(word) - vowels}")
+
+
+18.
+name = str(input("enter name: ")).lower()
+
+reversed = name[::-1]
+
+
+if name == reversed:
+  print("palindrome")
+else:
+    print("Not a palindrome")
+
+19. 
+list = [5,56,7,9,4,68,21,66,74,3]   
+list.append(36)
+print(list)
+
+20.
+list = [5,56,7,9,4,68,21,66,74,3]   
+list.insert(2,36)
+print(list)
+
+21.
+list = [5,56,7,9,4,68,21,66,74,3]   
+list.remove(56)
+print(list)
+
+25.
+list = [5,56,7,9,4,68,21,66,74,3]   
+list.sort()
+print(list)
+
+26.
+list = [5,56,7,9,4,68,21,66,74,3]   
+list.reverse()
+print(list)
+
+27.
+list = [5,56,7,9,4,68,21,66,74,3]   
+print(len(list))
+
+28.
+list = [5,56,7,9,4,68,21,66,74,3]   
+print(max(list))
+print(min(list))
+
+29.
+numbers = [5, 10, 15, 27, 25, 39, 35, 41, 45, 50]
+even_num = []
+odd_num = [] 
+even_sum = 0
+odd_sum = 0  
+
+for n in numbers:
+  if n % 2 == 0:
+    even_num.append(n)
+    even_sum += n
+    
+  else:
+    odd_num.append(n)
+    odd_sum += n
+    
+print(f"Even list: {even_num}")
+print(f"Odd list: {odd_num}")
+
+print(f"Total even: {even_sum}")
+print(f"Total odd: {odd_sum}")
+
+30.
+numbers = [5, 10, 15, 27, 25, 39, 35, 41, 45, 50]
+
+unique_num = sorted(set(numbers))
+
+print(f"second_largets: {unique_num[-2]}")
+
+31.
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+print(numbers[0:3])
+
+32.
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+print(numbers[-3:])
+
+33.
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+print(numbers[::2])
+
+34.
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+print(numbers[-1:])
+
+35.
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+print(numbers[2:6])
+
+36.
+number = [x**2 for x in range(1,21)]
+print(number)
+
+number = [x for x in range(1,21) if x%2==0]
+print(number)
+
+number = [x for x in range(1,21) if x%5==0]
+print(number)
+
+37.
+employees = {"amar", "samar", "ravikumar", "amit", "nihar"}
+
+emp_list = list(employees)
+emp_list.append("rakesh")
+print(emp_list)
+employees = tuple(emp_list)
+
+print(type(employees))
+
+
+38.
+set1 = {10, 20, 30, 40, 50}
+set2 = {40, 50, 60, 70, 80}
+
+union = set1 | set2
+common_elements = set1 & set2
+diff_set = set1 - set2
+diff_set2 = set2 - set1
+sym_diff = set1 ^ set2
+
+print(union)
+print(common_elements)
+print(diff_set)
+print(diff_set2)
+print(sym_diff)
+
+
+39.
+employee = {
+    "name": "Rahul",
+    "age": 25,
+    "salary": 30000,
+    "department": "IT"
+}
+employee["city"] = "Bhubaneswar"
+employee["salary"] = 80000
+del employee["salary"]
+
+print(employee)
+for key in employee.keys()
+ print(key)
+
+ for value in employee.values()
+ print(value)
+
+40.
+numbers = [10, 20, 10, 30, 20, 10, 40]
+freq = {}
+
+for n in numbers:
+   if n in freq:
+      freq[n] += 1
+   else:
+     freq[n] = 1
+print(freq)
+
+41.
+students = {
+    "Rahul": 85,
+    "Amit": 72,
+    "Priya": 95
+}
+
+
+students["Neha"] = 56
+
+mark_list = sorted(students.values())
+print(f"Maximum mark: {mark_list[-1]}")
+print(f"Average mark: {sum(mark_list) / len(mark_list)}")
+
+for name, marks in students.items():
+   if marks > 80:
+    print("student scored more than 80:", name)
+
+print(students)
