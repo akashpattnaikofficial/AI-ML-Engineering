@@ -1,0 +1,20 @@
+[
+  {
+    "id": 101,
+    "name": "Aarav Patnaik",
+    "department": "Engineering",
+    "salary": 65000
+  },
+  {
+    "id": 102,
+    "name": "Meera Mohanty",
+    "department": "HR",
+    "salary": 48000
+  },
+  {
+    "id": 103,
+    "name": "Rohan Das",
+    "department": "Finance",
+    "salary": 55000
+  }
+]

@@ -360,3 +360,489 @@ for name, marks in students.items():
     print("student scored more than 80:", name)
 
 print(students)
+
+
+42.
+mark = float(input("Enter you marks: "))
+score = int(mark)
+
+if 0>score or score>100 :
+   print("Invalid")
+elif score in range(90,101) :
+   print("Grade A")
+elif score in range(90,101):
+   print("Grade B")
+elif score in range(80,90):
+   print("Grade C")
+elif score in range(70,80):
+   print("Grade D")
+elif score in range(60,70):
+   print("Grade E")
+else :
+   print("Grade F")
+
+
+43. 
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter Second number: "))
+oprt = str(input("Enter operator: "))
+
+match oprt:
+    case "+":
+      print(num1 + num2)
+    case "-":
+      print(num1 - num2)
+    case "*":
+      print(num1 + num2)
+    case "-":
+      print(num1 / num2)
+
+44.
+num = int(input("Enter number: "))
+factorial = 1
+
+while num>1:
+  factorial *= num
+  num -= 1
+print(factorial)
+
+
+45.
+n = int(input("Enter a number: "))
+
+if n <= 1:
+    print(f"{n} is not a prime number")
+else:
+    is_prime = True
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            is_prime = False
+            break
+
+    if is_prime:
+        print(f"{n} is a prime number")
+    else:
+        print(f"{n} is not a prime number")
+
+46.
+def calculate_salary(name, basic_salary, bonus):
+    total_salary = basic_salary + bonus
+    return {
+        "Employee name": name,
+        "Basic salary": basic_salary,
+        "Bonus": bonus,
+        "Total salary": total_salary,
+    }
+
+
+record = calculate_salary("akash", 25, 50)
+print(record)
+print(f"{record['Employee name']} has total salary: {record['Total salary']}")
+
+47.
+def employee_info(name, age, department="General", salary=30000):
+    print(f"Name: {name}")
+    print(f"Age: {age}")
+    print(f"Department: {department}")
+    print(f"Salary: {salary}")
+    print("-" * 25)
+
+employee_info("Ananya", 26)
+employee_info("Rohan", 31, "Engineering", 75000)
+
+def calculate_total(*args):
+    total = 0
+    for num in args:
+        total += num
+    return total
+print(calculate_total(10, 20, 30))              
+print(calculate_total(5, 15, 25, 35, 45))       
+print(calculate_total(2.5, 7.5, 10))            
+print(calculate_total())                        
+
+48.
+def is_prime(num):
+    if num <= 1:
+        return False
+    for divisor in range(2, int(num ** 0.5) + 1):
+        if num % divisor == 0:
+            return False
+    return True
+
+
+def find_prime(*args):
+    primes = []
+    for i in range(*args):
+        if is_prime(i):
+            primes.append(i)
+    return primes
+
+
+prime_list = find_prime(10, 30)
+print(prime_list)  
+
+49.
+arr = [1,2,3,4,5,6,7,8,9,10]
+arr.insert(2,30)
+arr.insert(3,350)
+arr.insert(6,430)
+arr.insert(7,1130)
+arr.insert(10,830)
+arr.append(25)
+arr.remove(25)
+print(max(arr))
+print(min(arr))
+print(sum(arr))
+print(arr)
+
+
+50.
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+it = iter(fruits)
+
+try:
+    print(next(it))  # Apple
+    print(next(it))  # Banana
+    print(next(it))  # Mango
+    print(next(it))  # Orange
+    print(next(it))  # Raises StopIteration
+except StopIteration:
+    print("Reached the end of the iterator.")
+
+
+51.
+from datetime import datetime
+
+now = datetime.now()
+print(now)
+print(now.date())
+print(now.time())
+print(now.year, now.month, now.day)
+
+52.
+import math
+
+print(math.factorial(5))
+print(math.floor(5.57))
+print(math.ceil(7.2))
+print(math.pi)
+
+
+53.
+import json
+
+employee = {
+    "name": "Rahul",
+    "age": 25,
+    "salary": 35000,
+    "department": "IT"
+}
+
+employee_text = json.dumps(employee, indent = 2)
+print(employee_text)
+
+employee_data = json.loads(employee_text)
+print(employee_data["salary"])
+
+54.
+
+class Student:
+ def __init__(self, name, age, marks):
+       self.name = name
+       self.age = age
+       self.marks = marks
+ def display_info(self):
+       return f"My name is {self.name}, my age is {self.age}, my marks are {self.marks}"
+
+details = Student("akash", 25, 100)
+print(details.display_info())
+
+55.
+class Employee:
+   company = "Google"
+   def __init__(self, name, salary):
+          self.name = name
+          self.salary = salary
+   def display_info(self):
+          return f"My name is {self.name}, my salary is {self.salary}, i work at {self.company}."
+class Employee_one(Employee):
+   def __init__(self, name, salary, age):
+      super().__init__(name,salary)
+      self.age = age
+   def display_emp1_info(self):
+      base_info = super().display_info()
+      return f"{base_info} and my age is {self.age}"
+
+class Employee_two(Employee):
+   def __init__(self, name, salary, address):
+      super().__init__(name,salary)
+      self.address = address
+   def display_emp2_info(self):
+      base_info = super().display_info()
+      return f"{base_info} and my address is {self.address}"
+
+details = Employee("akash", 52000)
+details_one = Employee_one("Sambit", 552000, 25)
+details_two = Employee_two("rakesh", 88000, "BBSR")
+
+print(details.display_info())
+print(details_one.display_emp1_info())
+print(details_two.display_emp2_info())
+
+56.
+class Animal:
+   def __init__(self, name, age):
+      self.name = name
+      self.age = age
+   def display_info(self):
+      return f"Dog name is {self.name} and age is {self.age}"
+
+class Dog(Animal):
+    def __init__(self, name, age, breed):
+        super().__init__(name,age)
+        self.breed = breed
+    def display_dog_info(self):
+        old_info = super().display_info()
+        return f"{old_info} and breed is {self.breed}"
+
+details = Animal("Ramen", 12)
+dog_details = Dog("Jerry",  5, "Rottwiller")
+
+print(details.display_info())
+print(dog_details.display_dog_info())
+
+57.
+
+class Vehicle:
+    def start(self):
+        print("Vehicle is starting")
+
+
+class Car(Vehicle):
+    def start(self):
+        print("Car is starting")
+
+
+class Bike(Vehicle):
+    def start(self):
+        print("Bike is starting")
+
+
+car = Car()
+bike = Bike()
+
+car.start()
+bike.start()
+
+56.
+class Student:
+    school_name = "ABC School"
+    def __init__(self, name, marks):
+          self.name = name
+          self.marks = marks    
+
+    @classmethod
+    def change_school(cls):
+        cls.school_name = "TYU School"
+
+    def display_info(self):
+        return f"{self.name} | Marks: {self.marks} | School: {self.school_name}"
+
+Student.change_school()
+
+name1 = str(input("Enter name : "))
+marks1 = str(input("Enter marks : "))
+
+name2 = str(input("Enter name : "))
+marks2 = str(input("Enter marks : "))
+
+stud_1 = Student(name1, marks1)
+stud_2 = Student(name2, marks2)
+
+print(stud_1.display_info())
+print(stud_2.display_info())
+
+
+57.
+class Calculator:
+    @staticmethod
+    def add(a, b):
+        return a + b
+
+    @staticmethod
+    def subtract(a, b):
+        return a - b
+
+    @staticmethod
+    def multiply(a, b):
+        return a * b
+
+    @staticmethod
+    def divide(a, b):
+        if b == 0:
+            raise ZeroDivisionError("Cannot divide by zero.")
+        return a / b
+
+
+print(Calculator.add(10, 20))       # 30
+print(Calculator.multiply(5, 4))  # 20
+print(Calculator.subtract(10, 4)) # 6
+print(Calculator.divide(20, 4))   # 5.0
+
+58.
+class Employee:
+    def __init__(self, salary):
+        self.salary = salary  # Runs @salary.setter on initialization
+
+    @property
+    def salary(self):
+        if not hasattr(self, "_salary"):
+            raise AttributeError("Salary has been deleted.")
+        return self._salary
+
+    @salary.setter
+    def salary(self, new_salary):
+        if new_salary <= 0:
+            raise ValueError("Salary must be greater than zero.")
+        self._salary = new_salary
+
+    @salary.deleter
+    def salary(self):
+        if hasattr(self, "_salary"):
+            del self._salary
+            print("Salary deleted.")
+
+
+emp = Employee(30000)
+print(emp.salary)  # 30000
+
+emp.salary = 40000
+print(emp.salary)  # 40000
+
+del emp.salary     # Salary deleted.
+
+# Reassigning via setter can restore it:
+emp.salary = 28000
+print(emp.salary)  # 28000
+
+59.
+
+
+class BankAccount:
+
+    # 1. Class variable
+    bank_name = "BOI Bank"
+
+    # 2. Constructor
+    def __init__(self, account_holder, balance):
+        self._account_holder = account_holder
+        self._balance = balance
+
+    # 3. Deposit method
+    def deposit(self, amount):
+        if BankAccount.trans_amount(amount):
+            self.balance += amount
+            print(f"Deposited: {amount}")
+            print(f"Available balance: {self.balance}")
+
+    # 4. Withdraw method
+    def withdraw(self, amount):
+        if BankAccount.trans_amount(amount):
+            if amount <= self.balance:
+                self.balance -= amount
+                print(f"Withdrawn: {amount}")
+                print(f"Available balance: {self.balance}")
+            else:
+                print("Insufficient balance")
+
+    # 5. Display account information
+    def display_info(self):
+        print(f"Bank name: {BankAccount.bank_name}")
+        print(f"Account holder: {self._account_holder}")
+        print(f"Balance: {self.balance}")
+
+    # 6. Getter
+    @property
+    def balance(self):
+        if not hasattr(self, "_balance"):
+            raise AttributeError("Balance has been deleted.")
+        return self._balance
+
+    # 7. Setter
+    @balance.setter
+    def balance(self, new_balance):
+        if new_balance < 0:
+            raise ValueError("Balance cannot be negative.")
+        self._balance = new_balance
+
+    # 8. Deleter
+    @balance.deleter
+    def balance(self):
+        if hasattr(self, "_balance"):
+            del self._balance
+            print("Balance deleted.")
+
+    # 9. Class method
+    @classmethod
+    def new_bank_name(cls, name):
+        cls.bank_name = name
+
+    # 10. Static method
+    @staticmethod
+    def trans_amount(amount):
+        if amount > 0:
+            return True
+        raise ValueError("Transaction amount must be greater than zero.")
+
+
+# 11. Inheritance
+class SavingAmount(BankAccount):
+
+    def __init__(self, account_holder, balance, interest_rate):
+        super().__init__(account_holder, balance)
+        self.interest_rate = interest_rate
+
+    # 12. Calculate yearly interest
+    def calculate_interest(self):
+        interest = (self.balance * self.interest_rate) / 100
+        return interest
+
+    # 13. Method overriding
+    def display_info(self):
+        super().display_info()
+        print(f"Interest rate: {self.interest_rate}%")
+        print(f"Yearly interest: {self.calculate_interest()}")
+
+
+# ========== TESTING ==========
+
+account = SavingAmount("Akash", 10000, 5)
+
+print("\n--- Initial Account Details ---")
+account.display_info()
+
+print("\n--- Deposit ---")
+account.deposit(5000)
+
+print("\n--- Withdraw ---")
+account.withdraw(2000)
+
+print("\n--- Updated Account Details ---")
+account.display_info()
+
+print("\n--- Class Method ---")
+SavingAmount.new_bank_name("SBI Bank")
+account.display_info()
+
+print("\n--- Static Method ---")
+print(BankAccount.trans_amount(500))
+
+print("\n--- Setter ---")
+account.balance = 20000
+print("Updated balance:", account.balance)
+
+print("\n--- Deleter ---")
+del account.balance
+
+# Uncomment to test the getter after deletion:
+# print(account.balance)
